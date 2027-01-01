@@ -1,35 +1,41 @@
-# Java Health-Centre Assignment (Tasks 1–6)
+# Java Health-Centre Assignment
 
-Each task is an independent Java program. Open the `Assignment` folder in VS Code.
+This repository contains Java programming tasks and the integrated Community Health-Centre Appointment and Queue Management System.
 
-## Folder structure
-- Task1/Main.java — problem analysis and candidate classes
-- Task2/Main.java — data types, jagged arrays and validation
-- Task3/Main.java — appointment slot allocation and waiting-queue priority
-- Task4/Main.java — Patient, Doctor, Appointment and Bill classes
-- Task5/Main.java — static members and object life cycle
-- Task6/Main.java — inheritance hierarchy and constructor order
+## Assignment Tasks 1–6
+- Task 1: Problem analysis and candidate classes
+- Task 2: Data types, jagged arrays and validation
+- Task 3: Appointment slot allocation and waiting-queue priority
+- Task 4: Patient, Doctor, Appointment and Bill classes
+- Task 5: Static members and object life cycle
+- Task 6: Inheritance hierarchy and constructor order
 
-## Run a task
-Open the terminal in the required task folder and run:
+## Assignment 1: Community Health-Centre Appointment and Queue Management System
 
-```bash
-javac Main.java
-java Main
+### Requirements
+- JDK 17 or later
+- Visual Studio Code with Java Extension Pack (recommended)
+
+### Project Structure
+- `model`: Patient hierarchy, Doctor, Appointment, Bill and interfaces.
+- `service`: Registration, appointment allocation and priority queue operations.
+- `application`: Runnable demonstration.
+
+### Implemented Features
+- Patient registration with duplicate-ID validation.
+- Appointment allocation and doctor/time conflict validation.
+- Sequential token generation.
+- Priority queue for emergency, appointment and walk-in patients.
+- Bill calculation, tele-consultation charge and eligible-patient subsidy.
+- Payment status and daily summary.
+
+### Run Assignment 1
+Open the Assignment 1 project folder in the terminal and run:
+
+```powershell
+javac -d out (Get-ChildItem -Path .\src -Recurse -Filter *.java).FullName
+java -cp out application.Main
 ```
 
-Repeat inside Task1, Task2, ... Task6. Each folder has its own `Main` class, so compile/run one task at a time.
-
-## GitHub
-From the parent folder that contains `Assignment`, initialise and push your repository:
-
-```bash
-git init
-git add .
-git commit -m "Add Java health centre tasks 1 to 6"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-git push -u origin main
-```
-
-Replace the remote URL with your own GitHub repository URL.
+### Limitations
+This is an in-memory academic prototype. Data is reset when the program exits. Persistent storage would require a database.
